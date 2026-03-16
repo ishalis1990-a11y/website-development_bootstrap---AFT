@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio Navbar</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Navbar */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background-color:#00cfc8;
+    padding:15px 50px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+/* Logo */
+.logo{
+    display:flex;
+    align-items:center;
+    font-size:22px;
+    font-weight:bold;
+    color:white;
+}
+
+/* Logo icon */
+.logo-icon{
+    width:35px;
+    height:35px;
+    border:2px solid white;
+    border-radius:8px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-right:10px;
+    font-size:18px;
+}
+
+/* Nav links */
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:30px;
+    margin:0;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#003b3a;
+}
+
+/* Carousel images */
+.carousel img{
+    height:500px;
+    object-fit:cover;
+}
+
+/* Sections */
+section{
+    min-height:500px;
+    padding:80px;
+}
+
+</style>
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbarNav" data-bs-offset="50" tabindex="0">
+
+<!-- Navbar -->
+<nav class="navbar" id="navbarNav">
+
+<div class="logo">
+<div class="logo-icon">P</div>
+Portfolio
+</div>
+
+<ul class="nav-links">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- Home Section -->
+<div id="home">
+
+<div id="carouselExampleCaptions" class="carousel slide">
+
+<div class="carousel-indicators">
+<button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"></button>
+<button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"></button>
+<button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"></button>
+</div>
+
+<div class="carousel-inner">
+
+<div class="carousel-item active">
+<img src="cat walking.jpg" class="d-block w-100" alt="cat">
+<div class="carousel-caption">
+<h5>My Cat</h5>
+<p>A pencil drawing.</p>
+</div>
+</div>
+
+<div class="carousel-item">
+<img src="my crochet.JPG" class="d-block w-100" alt="crochet">
+<div class="carousel-caption">
+<h5>My Crochet Work</h5>
+<p>A project I created with crochet.</p>
+</div>
+</div>
+
+<div class="carousel-item">
+<img src="qatar.jpg" class="d-block w-100" alt="qatar">
+<div class="carousel-caption">
+<h5>Qatar</h5>
+<p>A beautiful view from Qatar.</p>
+</div>
+</div>
+
+</div>
+
+<button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</button>
+
+<button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+<span class="carousel-control-next-icon"></span>
+</button>
+
+</div>
+
+</div>
+
+<!-- About Section -->
+<section id="about" class="bg-light">
+<h2>About Section</h2>
+<p>This website is about my portfolio. It includes the achievements and the works of mine. It is a very simple portfolio which has been made with the very minimal code and color. As it is my portfolio, I would like to include few details of mine. My name is Keerthana and I am from India. I like to do many tasks and have various hobbies. It includes crocheting, drawing, tourism, public speaking, dancing, singing and much more. I also have my certificates in coding for mastering my various skills of website development. I spend my free time doing something creative and useful to the society and do work to enhance myself in each work I do. I feel that we should be able to achieve something in this world that is useful to us and others around us.The below show my coding certificates.   </p>
+<img src="coding cert].jpeg" alt="cert1">
+<img src="website cert.jpeg" alt="cert2">
+</section>
+
+
+
+<!-- Contact Section -->
+<section id="contact" class="bg-light">
+<h2>Contact Section</h2>
+<p>You can contact me to know about the various updates. You can register your self through the form given below and become one of the member of MY PORTFOLIO website and you will be constantly receiving updates on how to enhance yourselves and make yourself visible to the world. I am working towards the aim to make sure that everyone in the world is a part and helpful to one other. BECOME A MEMBER OF THIS WEBSITE AND SHOWCASE YOUR TALLENTS TO THE WORLD.  You can follow my updates in my facebook, insta, and youtube channels. Thank you for taking your time to visit my website and thinking about it. The form is as follows:</p>
+<form action="/signup" method="POST">
+  <input type="text" name="name" placeholder="Full Name" required>
+
+  <input type="email" name="email" placeholder="Email Address" required>
+
+  <input type="password" name="password" placeholder="Password" required>
+
+  <input type="tel" name="phone" placeholder="Phone Number (optional)">
+
+  <label>
+    <input type="checkbox" name="terms" required>
+    I agree to the Terms & Conditions
+  </label>
+
+  <button type="submit">Create Account</button>
+</form>
+</section>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
